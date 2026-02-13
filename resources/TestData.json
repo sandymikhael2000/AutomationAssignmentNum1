@@ -1,0 +1,14 @@
+{
+  "validCredentials": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalidCredentials": {
+    "username": "sandy",
+    "password": "s@123"
+  },
+  "invalidCredentialsWithoutPassword": {
+    "username": "sandy",
+    "password": ""
+  }
+}
