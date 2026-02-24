@@ -33,5 +33,26 @@ public class DataDriven {
             navigate.forward();
 
         }
+
+
+        public void switchToNewTab() {
+
+            String currentWindow = driver.getWindowHandle();
+
+            for (String windowHandle : driver.getWindowHandles()) {
+                if (!windowHandle.equals(currentWindow)) {
+                    driver.switchTo().window(windowHandle);
+                    break;
+                }
+            }
+        }
+        public void closeCurrentTabAndSwitchBack() {
+
+            String mainWindow = driver.getWindowHandles().iterator().next();
+
+            driver.close();
+
+            driver.switchTo().window(mainWindow);
+        }
     }
 }

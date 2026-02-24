@@ -20,7 +20,7 @@ public class LoginTest extends BaseTest {
         } catch (InterruptedException e) {
             throw new RuntimeException(e);
         }
-        getWindowManger().goBack();
+       // getWindowManger().goBack();
     }
 
     @Test(priority = 2)

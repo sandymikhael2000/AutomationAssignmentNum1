@@ -37,6 +37,8 @@ public class LoginPage {
     }
 
 
+
+
     public boolean isAtInventoryPage() {
         return driver.getCurrentUrl().contains("inventory.html");
     }
